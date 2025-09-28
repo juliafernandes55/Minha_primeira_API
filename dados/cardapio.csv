@@ -1,0 +1,51 @@
+id,nome,preco,categoria,descricao
+1,Pizza Margherita,25.90,Pizza,Molho de tomate e mussarela de búfala
+2,Pizza Pepperoni,28.50,Pizza,Molho de tomate e pepperoni importado
+3,Pizza Calabresa,26.90,Pizza,Molho de tomate e calabresa artesanal
+4,Pizza Quatro Queijos,32.00,Pizza,Mussarela parmesão gorgonzola e provolone
+5,Pizza Portuguesa,29.50,Pizza,Presunto ovos cebola azeitona e ervilha
+6,Pizza Frango Catupiry,27.90,Pizza,Frango desfiado com catupiry original
+7,Pizza Brigadeiro,24.90,Pizza,Pizza doce com brigadeiro e granulado
+8,Pizza Banana Canela,22.90,Pizza,Pizza doce com banana e canela
+9,Hambúrguer Artesanal,18.50,Lanches,Pão artesanal com carne 180g
+10,Hambúrguer Vegano,20.00,Lanches,Hambúrguer de grão-de-bico
+11,Hambúrguer Bacon,21.50,Lanches,Carne 180g com bacon crocante
+12,Cheeseburger Duplo,24.90,Lanches,Duas carnes com queijo cheddar
+13,Hambúrguer de Frango,17.90,Lanches,Peito de frango grelhado
+14,Hot Dog Completo,12.90,Lanches,Salsicha com todos os molhos
+15,Sanduíche de Pernil,16.50,Lanches,Pernil suíno desfiado no pão
+16,Wrap de Frango,14.90,Lanches,Tortilha com frango e salada
+17,Salada Caesar,15.00,Saladas,Alface romana com molho caesar
+18,Salada Tropical,17.50,Saladas,Mix de folhas com frutas da estação
+19,Salada Caprese,19.90,Saladas,Tomate mussarela de búfala e manjericão
+20,Salada de Quinoa,21.00,Saladas,Quinoa com legumes e azeite especial
+21,Salada Mediterrânea,18.50,Saladas,Azeitonas tomate seco e queijo feta
+22,Salada de Salmão,28.50,Saladas,Salmão grelhado com folhas nobres
+23,Salada Waldorf,16.90,Saladas,Maçã nozes aipo e maionese especial
+24,Salada Niçoise,22.90,Saladas,Atum ovos batata e anchovas
+25,Lasanha Bolonhesa,22.90,Massas,Lasanha tradicional italiana
+26,Lasanha de Frango,21.90,Massas,Frango desfiado com molho branco
+27,Espaguete Carbonara,19.90,Massas,Massa com molho carbonara tradicional
+28,Penne Arrabiata,17.50,Massas,Penne com molho picante de tomate
+29,Fettuccine Alfredo,24.50,Massas,Massa com molho cremoso de queijo
+30,Nhoque da Casa,18.90,Massas,Nhoque de batata com molho especial
+31,Ravioli de Ricota,26.50,Massas,Massa recheada com ricota e espinafre
+32,Parafuso ao Pesto,21.50,Massas,Massa espiral com molho pesto
+33,Risotto de Camarão,32.00,Risotos,Arroz arbóreo com camarões grandes
+34,Risotto de Cogumelos,28.00,Risotos,Arroz arbóreo com mix de cogumelos
+35,Risotto de Salmão,35.50,Risotos,Salmão fresco com arroz cremoso
+36,Risotto Vegetariano,25.50,Risotos,Legumes da estação no arroz arbóreo
+37,Risotto de Camarão Rosa,38.90,Risotos,Camarão rosa com aspargos
+38,Bife à Parmegiana,29.50,Carnes,Bife empanado com queijo e molho
+39,Picanha Grelhada,42.90,Carnes,Picanha nobre na brasa com farofa
+40,Frango à Milanesa,24.50,Carnes,Peito de frango empanado crocante
+41,Salmão Grelhado,36.90,Peixes,Salmão fresco com ervas finas
+42,Bacalhau ao Forno,39.50,Peixes,Bacalhau português com batatas
+43,Tilápia na Crosta,28.90,Peixes,Tilápia com crosta de ervas
+44,Moqueca de Peixe,34.50,Peixes,Peixe em leite de coco e dendê
+45,Camarão na Moranga,45.90,Frutos do Mar,Camarão refogado na moranga
+46,Pudim de Leite,8.50,Sobremesas,Pudim caseiro com calda de caramelo
+47,Tiramisu,12.90,Sobremesas,Sobremesa italiana tradicional
+48,Cheesecake,11.50,Sobremesas,Torta de queijo com calda de frutas
+49,Mousse de Chocolate,9.90,Sobremesas,Mousse cremoso com chocolate belga
+50,Açaí na Tigela,14.90,Sobremesas,Açaí com granola e frutas
